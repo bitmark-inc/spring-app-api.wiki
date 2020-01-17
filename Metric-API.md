@@ -24,7 +24,10 @@ Request: GET /metrics/total-users?from=1578983286&to=1578988286
 Response:
 {
     "result": {
-        "total": 1
+        "total": {
+            "android": 0,
+            "ios": 1
+        }
     }
 }
 ```
