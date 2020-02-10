@@ -137,6 +137,40 @@ In case of success: HTTP Status Accepted with payload:
 }
 ```
 
+### Posts & reactions stats
+These API provide a statistic for how many posts and reactions a user have, along with the average stats from all users on the system.
+#### Endpoint
+*(JWT Authorized)*
+```url
+GET /api/stats/posts
+GET /api/stats/reactions
+```
+
+#### Response
+In case of success: HTTP Status Accepted with payload:
+```json
+{
+    "result": {
+        "link": {
+            "sys_avg": 1938.4383561643835,
+            "count": 4
+        },
+        "media": {
+            "sys_avg": 3.958904109589041,
+            "count": 2
+        },
+        "undefined": {
+            "sys_avg": 0,
+            "count": 0
+        },
+        "update": {
+            "sys_avg": 17.986301369863014,
+            "count": 0
+        }
+    }
+}
+```
+
 ## Server assets
 Contains all server static assets
 
